@@ -18,7 +18,7 @@ st.set_page_config(
 )
 
 # 請將這裡替換成 Google Sheets 發布的 CSV 網址
-GOOGLE_SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSlQOy8essSX_03zrxNq-3_5A5dmUXc4lt7YdnORb2YWsovtJouGsqZQJdfKMd9kQ/pubhtml"
+GOOGLE_SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSlQOy8essSX_03zrxNq-3_5A5dmUXc4lt7YdnORb2YWsovtJouGsqZQJdfKMd9kQ/pub?output=csv"
 
 # 自動更新間隔（秒）
 AUTO_REFRESH_SECONDS = 60
